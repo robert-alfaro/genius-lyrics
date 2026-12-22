@@ -1,0 +1,52 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "description": "Richte Genius.com für die Suche nach Liedtexten ein.",
+                "data": {
+                    "monitor_all": "Alle Mediaplayer-Entitäten überwachen",
+                    "notify_new_players": "Benachrichtigungen bei neuen Mediaplayern aktivieren"
+                }
+            },
+            "select_entities": {
+                "description": "Wähle die Mediaplayer für die Liedtextsuche aus."
+            }
+        },
+        "abort": {
+            "already_configured": "Die Integration Genius Lyrics ist bereits eingerichtet."
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "monitor_all": "Alle Mediaplayer-Entitäten überwachen",
+                    "notify_new_players": "Benachrichtigungen bei neuen Mediaplayern aktivieren"
+                }
+            },
+            "select_entities": {
+                "description": "Wähle die Mediaplayer für die Liedtextsuche aus."
+            }
+        }
+    },
+    "services": {
+        "search_lyrics": {
+            "name": "Liedtext suchen",
+            "description": "Liedtext von Genius.com abrufen",
+            "fields": {
+                "entity_id": {
+                    "name": "Entität",
+                    "description": "ID der Sensorentität, der die Titeldaten zugeordnet werden sollen."
+                },
+                "media_artist": {
+                    "name": "Interpret",
+                    "description": "Name des Interpreten."
+                },
+                "media_title": {
+                    "name": "Titel",
+                    "description": "Name des Liedes."
+                }
+            }
+        }
+    }
+}
